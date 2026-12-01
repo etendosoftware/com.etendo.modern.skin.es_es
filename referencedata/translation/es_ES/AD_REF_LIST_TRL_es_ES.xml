@@ -2,14 +2,14 @@
 <compiereTrl baseLanguage="en_US" language="es_ES" table="AD_REF_LIST" version="">
   <row id="544822B949C04F44BA7ABC57C0D1E8E3" trl="Y">
     <value column="Name" isTrl="Y" original="Modern Skin Enabled">Skin moderno habilitado</value>
-    <value column="Description" isTrl="N" original="Y (default) turns the Etendo Modern Skin on; N gives the stock look back."/>
+    <value column="Description" isTrl="Y" original="Y (default) turns the Etendo Modern Skin on; N gives the stock look back.">Y (por defecto) activa Etendo Modern Skin; N devuelve el aspecto estándar.</value>
   </row>
   <row id="7DFDB9D1EFBB4451A09BBC3A59452E64" trl="Y">
     <value column="Name" isTrl="Y" original="Modern Skin Theme">Tema del skin moderno</value>
-    <value column="Description" isTrl="N" original="JSON object overriding the skin design tokens, e.g. {&quot;preset&quot;:&quot;etendo&quot;} or {&quot;preset&quot;:&quot;slate&quot;,&quot;primary&quot;:&quot;#0f766e&quot;,&quot;radius&quot;:&quot;4px&quot;}. Empty means the etendoNext preset; any omitted key falls back to the preset."/>
+    <value column="Description" isTrl="Y" original="JSON object with the colour, density, radius and font keys to override, e.g. {&quot;ink&quot;:&quot;#0f766e&quot;,&quot;topbar&quot;:&quot;#ccfbf1&quot;} or {&quot;density&quot;:&quot;compact&quot;}. Empty means the default look of the new UI; the README lists every key.">Objeto JSON con las claves de color, densidad, radio y fuente a modificar, p. ej. {&quot;ink&quot;:&quot;#0f766e&quot;,&quot;topbar&quot;:&quot;#ccfbf1&quot;} o {&quot;density&quot;:&quot;compact&quot;}. Vacío equivale al aspecto por defecto de la nueva UI; el README lista todas las claves.</value>
   </row>
   <row id="8FFA8A517C514FE680C33154F8BA676B" trl="Y">
     <value column="Name" isTrl="Y" original="Modern Skin Navigation">Navegación del skin moderno</value>
-    <value column="Description" isTrl="N" original="sidebar (default) shows the menu as a panel down the left; topbar keeps the stock navigation."/>
+    <value column="Description" isTrl="Y" original="sidebar (default) shows the menu as a panel down the left; topbar keeps the stock navigation.">sidebar (por defecto) muestra el menú como un panel a la izquierda; topbar mantiene la navegación estándar.</value>
   </row>
 </compiereTrl>
