@@ -1,0 +1,58 @@
+/**
+*   This file was generated automatically by the 'createModuleBuild' task.
+*   Created at: 2026-12-01T16:29:21.209823Z.
+*
+*   WARNING: Do not put your credentials directly in this file.
+*
+*/
+
+group          = "com.etendo"
+version        = "1.0.0"
+description    = "Traducción al español (España) de los textos propios de Etendo Modern Skin Shell: menús del formulario y de columnas, barra de herramientas, contador de registros y preferencias."
+ext.artifact   = "modern.skin.es_es"
+ext.repository = "https://maven.pkg.github.com/etendosoftware/com.etendo.modern.skin.es_es"
+
+configurations {
+    moduleDependencyContainer
+}
+
+publishing {
+    publications {
+        "com.etendo.modern.skin.es_es"(MavenPublication) {
+            from components.java
+            groupId    = group
+            artifactId = artifact
+            version    = version
+        }
+    }
+    repositories {
+        maven {
+            url = "https://maven.pkg.github.com/etendosoftware/com.etendo.modern.skin.es_es"
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = "https://maven.pkg.github.com/etendosoftware/com.etendo.modern.skin.es_es"
+    }
+    maven {
+        url = "https://repo.futit.cloud/repository/maven-releases"
+    }
+    maven {
+        url = "https://repo.futit.cloud/repository/maven-public-releases"
+    }
+    maven {
+        url = "https://repo.futit.cloud/repository/maven-public-jars"
+    }
+}
+
+/**
+* Declare Java dependencies using 'implementation'
+* Ex: implementation "com.sun.mail:javax.mail:1.6.2"
+*/
+dependencies {
+    // No etendo-core dependency: a translation works with any Core version (see "Publishing a
+    // Translation Module and its Bundle"). It translates com.etendo.modern.skin, declared in AD_MODULE_DEPENDENCY.
+}

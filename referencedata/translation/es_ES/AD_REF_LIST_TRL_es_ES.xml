@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<compiereTrl baseLanguage="en_US" language="es_ES" table="AD_REF_LIST" version="">
+  <row id="544822B949C04F44BA7ABC57C0D1E8E3" trl="Y">
+    <value column="Name" isTrl="Y" original="Modern Skin Enabled">Skin moderno habilitado</value>
+    <value column="Description" isTrl="N" original="Y (default) turns the Etendo Modern Skin on; N gives the stock look back."/>
+  </row>
+  <row id="7DFDB9D1EFBB4451A09BBC3A59452E64" trl="Y">
+    <value column="Name" isTrl="Y" original="Modern Skin Theme">Tema del skin moderno</value>
+    <value column="Description" isTrl="N" original="JSON object overriding the skin design tokens, e.g. {&quot;preset&quot;:&quot;etendo&quot;} or {&quot;preset&quot;:&quot;slate&quot;,&quot;primary&quot;:&quot;#0f766e&quot;,&quot;radius&quot;:&quot;4px&quot;}. Empty means the etendoNext preset; any omitted key falls back to the preset."/>
+  </row>
+  <row id="8FFA8A517C514FE680C33154F8BA676B" trl="Y">
+    <value column="Name" isTrl="Y" original="Modern Skin Navigation">Navegación del skin moderno</value>
+    <value column="Description" isTrl="N" original="sidebar (default) shows the menu as a panel down the left; topbar keeps the stock navigation."/>
+  </row>
+</compiereTrl>
