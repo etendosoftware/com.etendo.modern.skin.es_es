@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<compiereTrl baseLanguage="en_US" language="es_ES" table="AD_MESSAGE" version="">
+  <row id="1312EA152EE844189F5E6BAD9ADE06C6" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Actions">Acciones</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="23CE9399DBA345CC95B11D60A0B9922D" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Filters">Filtros</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="33028D50CF4F49C4BF75673E7932D753" trl="Y">
+    <value column="MsgText" isTrl="Y" original="1 record">1 registro</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="3AA9308A61A94FC5AD29AEC112CB2D8E" trl="Y">
+    <value column="MsgText" isTrl="Y" original="In a hidden section">En una sección oculta</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="437BA255A5714480878186026D0BCD90" trl="Y">
+    <value column="MsgText" isTrl="Y" original="More actions">Más acciones</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="43B6526EEDEE4228AB0EF6D5595EB98B" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Search column">Buscar columna</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="4D863D28ED584A26834C28F1BD3127B2" trl="Y">
+    <value column="MsgText" isTrl="Y" original="No field matches">Ningún campo coincide</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="52E8593BE6BC447DA942E85223DCB291" trl="Y">
+    <value column="MsgText" isTrl="Y" original="more than {0} records">más de {0} registros</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="53F0058896B4427E9801181FCCE36C6E" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Search field">Buscar campo</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="559A3254B4AA4EC7A8FE97D6C889988E" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Some fields with errors are hidden:">Hay campos con errores que están ocultos:</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="607B03A7E8DA45C8A974F2FE705D7DC8" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Depends on the record">Según el registro</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="6262B44082914AA0B14105734B5AA4FB" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Reset">Restablecer</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="6C23198CF3454036AF3F404255FB227D" trl="Y">
+    <value column="MsgText" isTrl="Y" original="{0} records">{0} registros</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="6E356A770433453CBF08C2BE45C14284" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Nothing available here">No hay nada disponible</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="9D20B64D6691435CB23BAC739A41EAB6" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Required">Obligatorio</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="BF05824CC86F4619B1AC54154505EB99" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Some required fields are hidden">Hay campos obligatorios ocultos</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="C30082F32890459BA67BAF6439D4A4BF" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Show and focus">Mostrar y enfocar</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="D4B649EFA4E3467D9C04CB40FD91B85E" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Could not save in this browser: the choice lasts until the session ends.">No se pudo guardar en este navegador: la elección dura hasta que termine la sesión.</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="DA867074F0154DA9BE42ABFF3EB2A1F8" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Actions available for this record">Acciones disponibles para este registro</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="EDE858A98F53446F979BE49665462635" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Visible because of an error">Visible por un error</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="F07EB2D5BD754D359D240747A814506A" trl="Y">
+    <value column="MsgText" isTrl="Y" original="Show all">Mostrar todos</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+  <row id="FDCB73C0A4ED49A1A493E1437D8529FA" trl="Y">
+    <value column="MsgText" isTrl="Y" original="{0} of {1} visible">{0} de {1} visibles</value>
+    <value column="MsgTip" isTrl="N" original=""/>
+  </row>
+</compiereTrl>
